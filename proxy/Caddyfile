@@ -38,8 +38,3 @@ memory.{$MCP_DOMAIN} {
 	import common
 	reverse_proxy memory-mcp:8000
 }
-
-lylio.{$MCP_DOMAIN} {
-	import common
-	reverse_proxy lylio-mcp:8000
-}
