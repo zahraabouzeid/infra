@@ -38,3 +38,8 @@ memory.{$MCP_DOMAIN} {
 	import common
 	reverse_proxy memory-mcp:8000
 }
+
+trackable.{$MCP_DOMAIN} {
+	import common
+	reverse_proxy trackable-mcp:8000
+}
